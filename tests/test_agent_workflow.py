@@ -534,7 +534,7 @@ def test_agent_adaptively_inspects_reported_failed_service(
         ("Inspect kernel OOM errors", "get_kernel_log",
          {"lines": 50, "since_minutes": 60, "priority": "err"}),
         ("Investigate SSH failed login anomalies", "check_auth_log",
-         {"lines": 100, "since_minutes": 60, "brute_force_threshold": 10}),
+         {"lines": 200, "since_minutes": 5, "brute_force_threshold": 10}),
         ("Investigate port 5432", "inspect_listening_port", {"port": 5432}),
         ("Kiểm tra cổng 5432", "inspect_listening_port", {"port": 5432}),
         ("CPU usage high", "list_top_processes", {"limit": 10, "sort_by": "cpu"}),
